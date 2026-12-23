@@ -10,6 +10,7 @@ Chinese is the primary text, and every post comes with an English version. If th
 
 | Date | English | Chinese |
 |---|---|---|
+| 2026-12-24 | [Our database restore steps took five review rounds. The rule was what needed to change](posts/restore-rule.en.md) | [Chinese](posts/restore-rule.md) |
 | 2026-12-22 | [Our tests went from over an hour to five hours. How we found where the time went](posts/slow-tests-on-windows.en.md) | [Chinese](posts/slow-tests-on-windows.md) |
 | 2026-12-22 | [We changed models and costs fell. Why did the work get slower?](article.en.md) | [Chinese](article.md) |
 

@@ -10,6 +10,7 @@
 
 | 日期 | 中文 | 英文 |
 |---|---|---|
+| 2026-12-24 | [還原資料庫的步驟審了五輪，我們才發現該改的是規則](posts/restore-rule.md) | [English](posts/restore-rule.en.md) |
 | 2026-12-22 | [測試從一個多小時漲到五小時，我們怎麼找出時間花在哪](posts/slow-tests-on-windows.md) | [English](posts/slow-tests-on-windows.en.md) |
 | 2026-12-22 | [換了模型，成本降了，為什麼工作反而變慢？](article.md) | [English](article.en.md) |
 
